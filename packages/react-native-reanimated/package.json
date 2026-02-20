@@ -92,7 +92,7 @@
   "homepage": "https://docs.swmansion.com/react-native-reanimated",
   "dependencies": {
     "react-native-is-edge-to-edge": "^1.2.1",
-    "semver": "7.7.2"
+    "semver": "7.7.3"
   },
   "peerDependencies": {
     "@babel/core": "^7.0.0-0",
